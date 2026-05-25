@@ -1,0 +1,11 @@
+node_modules
+dist
+.vite
+server-data
+src-tauri/target
+src-tauri/gen
+*.log
+.env
+.env.*
+.git
+.gitignore
